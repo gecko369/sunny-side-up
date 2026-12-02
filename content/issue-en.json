@@ -1,110 +1,118 @@
 {
-  "issue_date": "2026-11-26",
-  "issue_line": "Thursday · November 26, 2026",
-  "preheader": "Happy Thanksgiving, Celebration! The tree lights up Saturday, the snow starts falling on Market Street, and Santa's back in town — from Sunni. ☀️",
-  "forecast": "<strong>Happy Thanksgiving, Celebration!</strong> Pour yourself a cup of coffee and pull up a rocker, hunni — I'm so thankful for every one of you. Warm Florida days are giving way to cooler evenings this holiday weekend, so tuck a light jacket in the car before you head to Town Center Saturday night.<br><br>The holiday season kicks off this weekend: the tree lighting, the first snowfall on Market Street, and Santa settling into his chair. I rounded it all up, plus three good reads, a few sweet deals, and the neighbors who make this town shine. <strong>— Sunni</strong>",
+  "issue_date": "2026-12-03",
+  "issue_line": "Thursday · December 3, 2026",
+  "preheader": "A free holiday market with Santa at Town Hall, the Holiday Home Tour, twinkly parades, and sweet local deals — from Sunni. ☀️",
+  "forecast": "<strong>Well, good mornin', Celebration!</strong> Pour yourself a cup of something warm and pull up a rocker, hunni — December has officially arrived. Expect classic Florida holiday weather this weekend: sunny days and cool, comfy evenings, so tuck a light sweater in the car before you head out to see the lights.<br><br>This is the busiest weekend on Celebration's holiday calendar — a free holiday market with Santa at Town Hall, the Holiday Home Tour, and twinkly parades all around us. I rounded it all up, plus three good reads, a few sweet deals, and some brand-new neighbors to welcome. <strong>— Sunni</strong>",
   "top_billing": {
-    "title": "Tree Lighting Ceremony at Celebration Town Center",
-    "when": "Saturday, Nov 28 · 5:00–9:30 PM · Front Street · Free",
-    "body": "If you do one thing this weekend, sugar, make it this one. The Saturday after Thanksgiving is when Celebration flips the switch on the holidays — a free evening along Front Street with the whole town and any family still in for the long weekend. Make a night of it: dinner on the lakefront, a stroll down Market Street, and the very first night of Now Snowing right around the corner.",
-    "url": "https://www.livethecelebrationlife.com/events/tree-lighting-ceremony-2026-celebration-town-center",
+    "title": "Tales of Holiday Magic: Free Holiday Market at Celebration Town Hall",
+    "when": "Sunday, Dec 6 · 12:00–5:00 PM · Celebration Town Hall · Free",
+    "body": "If you do one thing this weekend, sugar, make it this one. Once Upon a Magic Market fills Celebration Town Hall with local small-business vendors, holiday gifts and handmade goods, food trucks, live music, kids' activities, and a visit from Santa himself. It's free, it's pet-friendly (leashed pups welcome), and it's a short stroll from Market Street. Come early to beat the crowd and knock out a little holiday shopping while you're at it.",
+    "url": "https://www.livethecelebrationlife.com/events/tales-of-holiday-magic-free-holiday-market-at-celebration-town-hall-dec-6",
     "cta": "Get the details"
   },
   "events": [
     {
-      "day": "Thu",
-      "name": "Rise & Trot 5K: Thanksgiving Morning",
-      "meta": "Lake Nona Performance Center · 9 AM",
-      "url": "https://www.livethecelebrationlife.com/events/rise-trot-5k-thanksgiving-morning-in-lake-nona"
+      "day": "Fri",
+      "name": "KUA Movie in the Park: Free Holiday Film Night",
+      "meta": "Kissimmee Lakefront Park · 5:30 PM · free",
+      "url": "https://www.livethecelebrationlife.com/events/kua-movie-in-the-park-free-holiday-film-night-kissimmee-dec-4"
     },
     {
       "day": "Fri",
-      "name": "Santa Photos in Celebration (through Dec 31)",
-      "meta": "Market Street, Celebration · 5:30 PM",
-      "url": "https://www.livethecelebrationlife.com/events/santa-photos-in-celebration-nov-27-to-dec-31"
+      "name": "Oh What Fun! Lake Nona Holiday Festival (Dec 4–20)",
+      "meta": "Lake Nona Town Center · 6 PM",
+      "url": "https://www.livethecelebrationlife.com/events/oh-what-fun-lake-nona-holiday-festival-december-4-20"
     },
     {
       "day": "Sat",
-      "name": "Small Business Saturday in Winter Garden",
-      "meta": "Historic Downtown Winter Garden · 11 AM",
-      "url": "https://www.livethecelebrationlife.com/events/small-business-saturday-in-winter-garden-free-nov-28"
+      "name": "Holiday Home Tour: Celebration's Decorated Homes (Sat & Sun)",
+      "meta": "Celebration Foundation · 11 AM · $30 tickets",
+      "url": "https://www.livethecelebrationlife.com/events/holiday-home-tour-celebrations-decorated-homes"
     },
     {
       "day": "Sat",
-      "name": "Now Snowing: Nightly Snow on Market Street Begins",
-      "meta": "Celebration Town Center · 6 PM",
-      "url": "https://www.livethecelebrationlife.com/events/now-snowing-nightly-holiday-snow-celebration-fl"
+      "name": "Hunter's Creek Twilight Parade",
+      "meta": "Town Center Blvd, Hunter's Creek · 5 PM · free",
+      "url": "https://www.livethecelebrationlife.com/events/hunters-creek-twilight-parade-free-holiday-night"
     },
     {
       "day": "Sun",
-      "name": "Celebration Farmers Market: Holiday Season Sundays",
-      "meta": "Celebration Town Center · 10 AM",
-      "url": "https://www.livethecelebrationlife.com/events/celebration-farmers-market-holiday-season-sundays"
+      "name": "Rosen JCC Hanukkah Fest: Free Family Festival",
+      "meta": "Rosen JCC, Orlando · 1 PM · free",
+      "url": "https://www.livethecelebrationlife.com/events/rosen-jcc-hanukkah-fest-free-family-festival-in-orlando"
     }
   ],
   "blog": [
     {
-      "title": "Toys for Tots 2026 Near Celebration FL",
-      "tease": "Where to drop off a new toy this season, and what families need to know.",
-      "url": "https://www.livethecelebrationlife.com/blog/toys-for-tots-2026-near-celebration-fl-where-to-donate-and-what-families-need-to-know"
+      "title": "Dog Training Classes Near Celebration FL",
+      "tease": "From a local Celebration trainer to group classes along 192 — the best options for a better-behaved pup.",
+      "url": "https://www.livethecelebrationlife.com/blog/dog-training-classes-near-celebration-fl"
     },
     {
-      "title": "Meet the Celebration Foundation",
-      "tease": "The local nonprofit behind so much of our town's holiday magic.",
-      "url": "https://www.livethecelebrationlife.com/blog/meet-the-celebration-foundation-the-nonprofit-making-holiday-magic-in-celebration-fl"
+      "title": "Gig Work Near Celebration FL for Rideshare and Delivery Drivers",
+      "tease": "What Uber, DoorDash, Amazon Flex and Instacart pay around here, and when demand peaks.",
+      "url": "https://www.livethecelebrationlife.com/blog/gig-work-near-celebration-fl-for-rideshare-and-delivery-drivers"
     },
     {
-      "title": "Where to Pick Oranges Near Celebration FL This Season",
-      "tease": "Citrus season is here — the U-pick groves worth the drive.",
-      "url": "https://www.livethecelebrationlife.com/blog/where-to-pick-oranges-near-celebration-fl-this-season"
+      "title": "Churches in Celebration FL and When They Meet",
+      "tease": "Service times, livestreams, Spanish services, and Christmas plans at our local churches.",
+      "url": "https://www.livethecelebrationlife.com/blog/churches-in-celebration-fl-and-when-they-meet"
     }
   ],
   "storefront": {},
   "bright_spot": {},
   "guide": {
-    "label": "The Bright Pages",
-    "title": "The Newcomer's Guide to Celebration",
-    "body": "New to town or just love it here? The essential local handbook — the best eats, the parks, the must-knows, and the little secrets that make Celebration home.",
-    "url": "https://www.livethecelebrationlife.com/guides/newcomer",
-    "cta": "Open the guide"
+    "label": "The Almanac",
+    "title": "The Holidays in Celebration",
+    "body": "Now Snowing on Market Street, tree lightings, holiday markets, and the can't-miss lights — your whole December, sorted.",
+    "url": "https://www.livethecelebrationlife.com/guides/holidays",
+    "cta": "Get the free guide"
   },
   "real_estate": {},
   "new_members": [
     {
-      "cat": "Home Organizing · Celebration",
-      "name": "Brynmar Organizing",
-      "desc": "Home organization help for families and individuals, from a brand-new Celebration neighbor.",
-      "url": "https://www.livethecelebrationlife.com/united-states/celebration/top-category/brynmar-organizing",
-      "emoji": "🧺",
+      "cat": "Coffee · Kissimmee",
+      "name": "Florelas Coffee",
+      "desc": "Freshly roasted 100% Arabica coffee with Puerto Rican roots, plus mugs and gift sets.",
+      "url": "https://www.livethecelebrationlife.com/kissimmee/top-category/arlyn-pabon",
+      "emoji": "☕",
+      "emoji_bg": "#FFECE0"
+    },
+    {
+      "cat": "Dancewear · Kissimmee",
+      "name": "JIVE Dance Shop",
+      "desc": "A local dancewear shop for dance students, studios and exercise lovers.",
+      "url": "https://www.livethecelebrationlife.com/kissimmee/top-category/jive-dance-shop-llc",
+      "emoji": "🩰",
       "emoji_bg": "#FFF6D8"
     },
     {
-      "cat": "Air Conditioning · Kissimmee",
-      "name": "Fast Service AC",
-      "desc": "Family-owned AC repair, replacement and maintenance, serving Celebration since 2006.",
-      "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/fast-service-ac",
+      "cat": "Heating & Air · Kissimmee",
+      "name": "Master Cooling Mechanical",
+      "desc": "24/7 AC repair, installs and maintenance serving Celebration and nearby. Hablamos español.",
+      "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/master-cooling-mechanical-llc",
       "emoji": "❄️",
       "emoji_bg": "#E7F8F5"
     }
   ],
   "deals": [
     {
-      "name": "Fun Spot America Kissimmee",
-      "desc": "$89.95 Black Friday season pass — through Nov 30",
-      "tag": "$89.95",
-      "url": "https://www.livethecelebrationlife.com/coupons/89-95-black-friday-season-pass-at-fun-spot-america"
+      "name": "Celebration Golf Club",
+      "desc": "$50 December adult golf clinic — through Dec 18",
+      "tag": "$50",
+      "url": "https://www.livethecelebrationlife.com/coupons/50-december-adult-golf-clinic-at-celebration-golf-club"
     },
     {
-      "name": "Burn Boot Camp Celebration",
-      "desc": "Free Start Strong week — through Dec 5",
-      "tag": "FREE",
-      "url": "https://www.livethecelebrationlife.com/coupons/free-start-strong-week-at-burn-boot-camp-celebration"
+      "name": "Orangetheory Celebration",
+      "desc": "20% off class packs — through Dec 31",
+      "tag": "20% OFF",
+      "url": "https://www.livethecelebrationlife.com/coupons/20-off-class-packs-at-orangetheory-celebration"
     },
     {
-      "name": "Boggy Creek Airboat Adventures",
-      "desc": "$6 off a one-hour airboat tour",
-      "tag": "$6 OFF",
-      "url": "https://www.livethecelebrationlife.com/coupons/6-off-one-hour-airboat-tour-at-boggy-creek-kissimmee"
+      "name": "Upper Crust Pizza Celebration",
+      "desc": "5 XL cheese pizzas for $88 — through Dec 27",
+      "tag": "$88",
+      "url": "https://www.livethecelebrationlife.com/coupons/5-xl-cheese-pizzas-for-88-at-upper-crust-pizza-celebration"
     }
   ],
   "alist": [
@@ -129,8 +137,8 @@
   ],
   "giveaway": {},
   "did_you_know": {
-    "headline": "Celebration was dreamed up by Disney back in 1996.",
-    "body": "And every December, Market Street still \"snows\" on the hour — soap-foam flurries and all. Now you've got something to say at the Thanksgiving table. 😉"
+    "headline": "Celebration sees about 233 sunny days a year.",
+    "body": "That's roughly two out of every three. You're welcome."
   },
   "app_feature": {}
 }

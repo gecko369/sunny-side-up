@@ -1,117 +1,125 @@
 {
-  "issue_date": "2026-11-26",
-  "issue_line": "Quinta-feira · 26 de novembro de 2026",
-  "preheader": "Feliz Dia de Ação de Graças, Celebration! A árvore se acende no sábado, começa a nevar na Market Street e o Papai Noel chegou à cidade — com carinho, Sunni. ☀️",
-  "forecast": "<strong>Feliz Dia de Ação de Graças, Celebration!</strong> Pegue um cafezinho e puxe uma cadeira na varanda, querida — sou muito grata por cada um de vocês. Os dias quentinhos da Flórida estão dando lugar a noites mais fresquinhas neste feriado prolongado, então deixe um casaquinho leve no carro antes de ir ao Town Center no sábado à noite.<br><br>A temporada de festas começa neste fim de semana: o acendimento da árvore, a primeira nevada na Market Street e o Papai Noel se ajeitando na cadeira. Juntei tudo para você, mais três boas leituras, algumas ofertas gostosas e os vizinhos que fazem esta cidade brilhar. <strong>— Sunni</strong>",
+  "issue_date": "2026-12-03",
+  "issue_line": "Quinta-feira · 3 de dezembro de 2026",
+  "preheader": "Uma feira de Natal grátis com o Papai Noel no Town Hall, o Holiday Home Tour, desfiles iluminados e ofertas locais — com carinho, Sunni. ☀️",
+  "forecast": "<strong>Bom dia, Celebration!</strong> Pegue uma bebida quentinha e puxe a cadeira de balanço, querida — dezembro chegou de vez. Neste fim de semana o clima é o clássico Natal da Flórida: dias ensolarados e noites fresquinhas e gostosas, então deixe um casaquinho leve no carro antes de sair para ver as luzes.<br><br>É o fim de semana mais movimentado do calendário de fim de ano de Celebration: uma feira de Natal grátis com o Papai Noel no Town Hall, o Holiday Home Tour e desfiles iluminados por toda parte. Juntei tudo para você, mais três boas leituras, umas ofertas docinhas e alguns vizinhos novos para dar as boas-vindas. <strong>— Sunni</strong>",
   "top_billing": {
-    "title": "Acendimento da Árvore no Celebration Town Center",
-    "when": "Sábado, 28 de nov · 17h–21h30 · Front Street · Grátis",
-    "body": "Se for fazer só uma coisa neste fim de semana, meu bem, que seja esta. O sábado depois do Dia de Ação de Graças é quando Celebration dá a largada nas festas: uma noite gratuita na Front Street com a cidade inteira e a família que ainda estiver de visita no feriadão. Aproveite a noite toda: jantar à beira do lago, um passeio pela Market Street e a primeiríssima noite do Now Snowing logo ali na esquina.",
-    "url": "https://www.livethecelebrationlife.com/events/tree-lighting-ceremony-2026-celebration-town-center",
+    "title": "Tales of Holiday Magic: feira de Natal grátis no Celebration Town Hall",
+    "when": "Domingo, 6 de dez. · 12h–17h · Celebration Town Hall · Grátis",
+    "body": "Se você for fazer uma coisa só neste fim de semana, meu bem, que seja esta. O Once Upon a Magic Market enche o Celebration Town Hall de pequenos negócios locais, presentes de Natal e artesanato, food trucks, música ao vivo, atividades para as crianças e uma visita do próprio Papai Noel. É grátis, aceita pets (cachorrinhos na guia) e fica a uma caminhada curta da Market Street. Chegue cedo para fugir da multidão e adiantar as compras de Natal.",
+    "url": "https://www.livethecelebrationlife.com/events/tales-of-holiday-magic-free-holiday-market-at-celebration-town-hall-dec-6",
     "cta": "Ver os detalhes"
   },
   "events": [
     {
-      "day": "Qui",
-      "name": "Rise & Trot 5K: manhã de Ação de Graças",
-      "meta": "Lake Nona Performance Center · 9h",
-      "url": "https://www.livethecelebrationlife.com/events/rise-trot-5k-thanksgiving-morning-in-lake-nona"
+      "day": "Sex",
+      "name": "KUA Movie in the Park: noite de cinema natalino grátis",
+      "meta": "Kissimmee Lakefront Park · 17h30 · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/kua-movie-in-the-park-free-holiday-film-night-kissimmee-dec-4"
     },
     {
       "day": "Sex",
-      "name": "Fotos com o Papai Noel em Celebration (até 31 de dez)",
-      "meta": "Market Street, Celebration · 17h30",
-      "url": "https://www.livethecelebrationlife.com/events/santa-photos-in-celebration-nov-27-to-dec-31"
+      "name": "Oh What Fun! Festival de Natal de Lake Nona (4–20 dez.)",
+      "meta": "Lake Nona Town Center · 18h",
+      "url": "https://www.livethecelebrationlife.com/events/oh-what-fun-lake-nona-holiday-festival-december-4-20"
     },
     {
       "day": "Sáb",
-      "name": "Small Business Saturday em Winter Garden",
-      "meta": "Centro histórico de Winter Garden · 11h",
-      "url": "https://www.livethecelebrationlife.com/events/small-business-saturday-in-winter-garden-free-nov-28"
+      "name": "Holiday Home Tour: as casas decoradas de Celebration (sáb. e dom.)",
+      "meta": "Celebration Foundation · 11h · ingressos US$ 30",
+      "url": "https://www.livethecelebrationlife.com/events/holiday-home-tour-celebrations-decorated-homes"
     },
     {
       "day": "Sáb",
-      "name": "Now Snowing: começa a neve noturna na Market Street",
-      "meta": "Celebration Town Center · 18h",
-      "url": "https://www.livethecelebrationlife.com/events/now-snowing-nightly-holiday-snow-celebration-fl"
+      "name": "Desfile Twilight de Hunter's Creek",
+      "meta": "Town Center Blvd, Hunter's Creek · 17h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/hunters-creek-twilight-parade-free-holiday-night"
     },
     {
       "day": "Dom",
-      "name": "Feira de Produtores de Celebration: domingos de festas",
-      "meta": "Celebration Town Center · 10h",
-      "url": "https://www.livethecelebrationlife.com/events/celebration-farmers-market-holiday-season-sundays"
+      "name": "Rosen JCC Hanukkah Fest: festival em família grátis",
+      "meta": "Rosen JCC, Orlando · 13h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/rosen-jcc-hanukkah-fest-free-family-festival-in-orlando"
     }
   ],
   "blog": [
     {
-      "title": "Toys for Tots 2026 perto de Celebration FL",
-      "tease": "Onde doar um brinquedo novo nesta temporada e o que as famílias precisam saber.",
-      "url": "https://www.livethecelebrationlife.com/blog/toys-for-tots-2026-near-celebration-fl-where-to-donate-and-what-families-need-to-know"
+      "title": "Aulas de adestramento de cães perto de Celebration FL",
+      "tease": "De um adestrador local de Celebration a aulas em grupo na 192: as melhores opções para um cãozinho mais educado.",
+      "url": "https://www.livethecelebrationlife.com/blog/dog-training-classes-near-celebration-fl"
     },
     {
-      "title": "Conheça a Celebration Foundation",
-      "tease": "A organização sem fins lucrativos por trás de tanta magia de fim de ano na nossa cidade.",
-      "url": "https://www.livethecelebrationlife.com/blog/meet-the-celebration-foundation-the-nonprofit-making-holiday-magic-in-celebration-fl"
+      "title": "Trabalho por aplicativo perto de Celebration FL para motoristas e entregadores",
+      "tease": "Quanto pagam Uber, DoorDash, Amazon Flex e Instacart por aqui, e quando a demanda é maior.",
+      "url": "https://www.livethecelebrationlife.com/blog/gig-work-near-celebration-fl-for-rideshare-and-delivery-drivers"
     },
     {
-      "title": "Onde colher laranjas perto de Celebration FL nesta temporada",
-      "tease": "Chegou a época dos cítricos: os pomares de colha-você-mesmo que valem o passeio.",
-      "url": "https://www.livethecelebrationlife.com/blog/where-to-pick-oranges-near-celebration-fl-this-season"
+      "title": "Igrejas em Celebration FL e seus horários",
+      "tease": "Horários dos cultos e missas, transmissões ao vivo, cultos em espanhol e a programação de Natal das igrejas locais.",
+      "url": "https://www.livethecelebrationlife.com/blog/churches-in-celebration-fl-and-when-they-meet"
     }
   ],
   "storefront": {},
   "bright_spot": {},
   "guide": {
-    "label": "The Bright Pages",
-    "title": "O guia do recém-chegado a Celebration",
-    "body": "Chegou agora ou simplesmente ama morar aqui? O manual local essencial: os melhores lugares para comer, os parques, o que é preciso saber e os pequenos segredos que fazem de Celebration um lar.",
-    "url": "https://www.livethecelebrationlife.com/guides/newcomer",
-    "cta": "Abrir o guia"
+    "label": "The Almanac",
+    "title": "As festas de fim de ano em Celebration",
+    "body": "Now Snowing na Market Street, acendimentos de árvores, feirinhas de Natal e as luzes imperdíveis: seu dezembro inteiro, organizado.",
+    "url": "https://www.livethecelebrationlife.com/guides/holidays",
+    "cta": "Baixe o guia grátis"
   },
   "real_estate": {},
   "new_members": [
     {
-      "cat": "Organização residencial · Celebration",
-      "name": "Brynmar Organizing",
-      "desc": "Ajuda para organizar a casa de famílias e pessoas, de uma vizinha recém-chegada a Celebration.",
-      "url": "https://www.livethecelebrationlife.com/united-states/celebration/top-category/brynmar-organizing",
-      "emoji": "🧺",
+      "cat": "Café · Kissimmee",
+      "name": "Florelas Coffee",
+      "desc": "Café 100% arábica torrado na hora, com raízes porto-riquenhas, além de canecas e kits de presente.",
+      "url": "https://www.livethecelebrationlife.com/kissimmee/top-category/arlyn-pabon",
+      "emoji": "☕",
+      "emoji_bg": "#FFECE0"
+    },
+    {
+      "cat": "Roupas de dança · Kissimmee",
+      "name": "JIVE Dance Shop",
+      "desc": "Uma loja local de roupas de dança para alunos, estúdios e quem ama se exercitar.",
+      "url": "https://www.livethecelebrationlife.com/kissimmee/top-category/jive-dance-shop-llc",
+      "emoji": "🩰",
       "emoji_bg": "#FFF6D8"
     },
     {
       "cat": "Ar-condicionado · Kissimmee",
-      "name": "Fast Service AC",
-      "desc": "Conserto, troca e manutenção de ar-condicionado, empresa familiar que atende Celebration desde 2006.",
-      "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/fast-service-ac",
+      "name": "Master Cooling Mechanical",
+      "desc": "Conserto, instalação e manutenção de ar-condicionado 24h para Celebration e região. Falam espanhol.",
+      "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/master-cooling-mechanical-llc",
       "emoji": "❄️",
       "emoji_bg": "#E7F8F5"
     }
   ],
   "deals": [
     {
-      "name": "Fun Spot America Kissimmee",
-      "desc": "Passe de temporada de Black Friday por $89.95 — até 30 de nov",
-      "tag": "$89.95",
-      "url": "https://www.livethecelebrationlife.com/coupons/89-95-black-friday-season-pass-at-fun-spot-america"
+      "name": "Celebration Golf Club",
+      "desc": "Clínica de golfe para adultos em dezembro por US$ 50 — até 18 de dez.",
+      "tag": "$50",
+      "url": "https://www.livethecelebrationlife.com/coupons/50-december-adult-golf-clinic-at-celebration-golf-club"
     },
     {
-      "name": "Burn Boot Camp Celebration",
-      "desc": "Semana Start Strong grátis — até 5 de dez",
-      "tag": "FREE",
-      "url": "https://www.livethecelebrationlife.com/coupons/free-start-strong-week-at-burn-boot-camp-celebration"
+      "name": "Orangetheory Celebration",
+      "desc": "20% de desconto em pacotes de aulas — até 31 de dez.",
+      "tag": "20% OFF",
+      "url": "https://www.livethecelebrationlife.com/coupons/20-off-class-packs-at-orangetheory-celebration"
     },
     {
-      "name": "Boggy Creek Airboat Adventures",
-      "desc": "$6 de desconto num passeio de aerobarco de uma hora",
-      "tag": "$6 OFF",
-      "url": "https://www.livethecelebrationlife.com/coupons/6-off-one-hour-airboat-tour-at-boggy-creek-kissimmee"
+      "name": "Upper Crust Pizza Celebration",
+      "desc": "5 pizzas GG de queijo por US$ 88 — até 27 de dez.",
+      "tag": "$88",
+      "url": "https://www.livethecelebrationlife.com/coupons/5-xl-cheese-pizzas-for-88-at-upper-crust-pizza-celebration"
     }
   ],
   "alist": [
     {
       "cat": "Agência local · Winter Garden",
       "name": "Geckonaut Agency",
-      "desc": "Um Trusted Partner que ajuda negócios locais a serem encontrados on-line.",
+      "desc": "Um Trusted Partner que ajuda negócios locais a serem encontrados na internet.",
       "url": "https://www.livethecelebrationlife.com/united-states/winter-garden/top-category/geckonaut-agency",
       "cta": "Saiba mais",
       "emoji": "🦎",
@@ -120,7 +128,7 @@
     {
       "cat": "Quiropraxia · Kissimmee",
       "name": "Dishman Chiropractic and Wellness Center",
-      "desc": "Cuidados de quiropraxia e bem-estar pertinho de casa.",
+      "desc": "Quiropraxia e bem-estar pertinho de casa.",
       "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/dishman-chiropractic-and-wellness-center-inc",
       "cta": "Saiba mais",
       "emoji": "💆",
@@ -129,8 +137,8 @@
   ],
   "giveaway": {},
   "did_you_know": {
-    "headline": "Celebration foi idealizada pela Disney lá em 1996.",
-    "body": "E todo mês de dezembro, a Market Street ainda \"neva\" de hora em hora, com flocos de espuma e tudo. Agora você já tem assunto para a mesa de Ação de Graças. 😉"
+    "headline": "Celebration tem cerca de 233 dias de sol por ano.",
+    "body": "Isso dá quase dois em cada três. De nada."
   },
   "app_feature": {}
 }
