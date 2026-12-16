@@ -1,62 +1,62 @@
 {
-  "issue_date": "2026-12-10",
-  "issue_line": "Quinta-feira · 10 de dezembro de 2026",
-  "preheader": "Uma batalha gratuita de food trucks natalinos no Lakeside Park, cantigas de Natal com gatinhos, um desfile de luzes e ofertas locais — da Sunni. ☀️",
-  "forecast": "<strong>Bom dia, Celebration!</strong> Pegue uma caneca de algo quentinho e puxe a cadeira de balanço, querida. O tempo está ameno nesta semana de dezembro, com noites mais fresquinhas chegando no fim de semana, então deixe uma jaqueta leve por perto para todos esses passeios cheios de luzinhas.<br><br>E que fim de semana: uma disputa gratuita de food trucks natalinos aqui mesmo no Lakeside Park, cantigas de Natal (com gatinhos!) na Savannah Square e um desfile de luzes logo ali. Juntei tudo para você, além de três boas leituras e algumas ofertas docinhas. <strong>— Sunni</strong>",
+  "issue_date": "2026-12-17",
+  "issue_line": "Quinta-feira · 17 de dezembro de 2026",
+  "preheader": "O Concerto de Natal da CROA à beira do lago hoje à noite, o Messias de Handel na cidade, cafés da manhã com o Papai Noel, uma feira de Natal e fotos de pets com o Papai Noel — da Sunni. ☀️",
+  "forecast": "<strong>Bom dia, Celebration!</strong> Pegue algo quentinho e venha sentar um pouquinho na varanda, querida. Estamos naquele dezembro gostoso da Flórida, com dias de sol e noites mais fresquinhas, então deixe um casaquinho leve por perto para todas essas noites cheias de luzinhas.<br><br>E é uma das melhores semanas do ano para estar aqui em casa: o Concerto de Natal da CROA no Great Lawn hoje à noite, o <em>Messias</em> de Handel ali na Celebration Avenue e um sábado inteiro de diversão com o Papai Noel. Juntei tudo para você, além de três boas leituras e algumas ofertas docinhas. <strong>— Sunni</strong>",
   "top_billing": {
-    "title": "Batalha de Food Trucks Natalinos no Lakeside Park",
-    "when": "Sexta, 11 de dez · 18h–21h · Lakeside Park · Grátis",
-    "body": "Se for fazer só uma coisa neste fim de semana, meu bem, que seja esta. Os food trucks natalinos chegam ao Lakeside Park, na Sycamore Street, e você é o jurado: prove de cada trailer e depois vote no melhor petisco natalino da cidade. A entrada é grátis (a comida é cobrada por cada trailer), então leve uma canga ou cadeira dobrável, um pouco de dinheiro e cartão, e muito apetite. Chegue cedo para provar mais antes das filas.",
-    "url": "https://www.livethecelebrationlife.com/events/battle-of-the-holiday-food-trucks-free-dec-11",
+    "title": "Concerto de Natal da CROA no Lakeside Park",
+    "when": "Quinta, 17 de dez. · Portões 18h · Show por volta das 19h30 · Lakeside Park · Grátis para moradores",
+    "body": "Se for fazer uma coisa só esta semana, meu bem, que seja esta. O concerto anual de Natal de Celebration volta hoje à noite ao Great Lawn do Lakeside Park, com música ao vivo à beira do lago e o bairro inteiro em cima das cangas. É grátis para moradores de Celebration, então leve sua identificação da CROA ou comprovante de residência. Os portões abrem às 18h e a música começa por volta das 19h30. Estacione nos estacionamentos do Town Center ou na garagem da Front Street e vá caminhando; depois, dê uma passadinha na Market Street para ver a neve.",
+    "url": "https://www.livethecelebrationlife.com/events/croa-holiday-concert-2026-lakeside-park-december-17",
     "cta": "Ver os detalhes"
   },
   "events": [
     {
+      "day": "Qui",
+      "name": "Orquestra Filarmônica de Orlando: O Messias de Handel",
+      "meta": "Community Presbyterian Church, Celebration · 19h · a partir de $35",
+      "url": "https://www.livethecelebrationlife.com/events/orlando-philharmonic-handels-messiah-in-celebration-dec-17"
+    },
+    {
       "day": "Sex",
-      "name": "Noite de cinema: Esqueceram de Mim no Boxi Park",
-      "meta": "Boxi Park, Lake Nona · 18h",
-      "url": "https://www.livethecelebrationlife.com/events/home-alone-movie-night-at-boxi-park-in-lake-nona-dec-11"
+      "name": "Festa de Natal no Margaritaville com o Papai Noel",
+      "meta": "Margaritaville Resort Orlando · 18h–20h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/margaritaville-holiday-celebration-free-with-santa-dec-18"
     },
     {
       "day": "Sáb",
-      "name": "Karoling with Kittens: cantigas de Natal e resgate de gatinhos",
-      "meta": "Savannah Square, Celebration · 12h–15h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/karoling-with-kittens-caroling-cat-rescue"
+      "name": "Café da Manhã com o Papai Noel de Pijama",
+      "meta": "Chambers Park Community Center, Kissimmee · 10h–14h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/breakfast-with-santa-in-pajamas-free-kissimmee-dec-19"
     },
     {
       "day": "Sáb",
-      "name": "Desfile Festival of Lights de Kissimmee",
-      "meta": "Centro histórico de Kissimmee · a partir das 16h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/kissimmee-festival-of-lights-parade-2026-free-holiday-night-downtown"
+      "name": "Feira de Natal na Celebration Brewing",
+      "meta": "Celebration Brewing Co. · 12h–17h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/christmas-market-at-celebration-brewing-local-vendors-dec-19"
     },
     {
-      "day": "Dom",
-      "name": "Exposição de carros e picapes com arrecadação de brinquedos do Papai Noel",
-      "meta": "Promenade at Sunset Walk · 11h–14h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/santas-toy-drive-car-truck-show-dec-13-kissimmee"
-    },
-    {
-      "day": "Dom",
-      "name": "Festa de pintura natalina na Celebration Brewing Co.",
-      "meta": "Celebration Brewing Co. · 12h–14h",
-      "url": "https://www.livethecelebrationlife.com/events/holiday-paint-party-at-celebration-brewing-co"
+      "day": "Sáb",
+      "name": "Santa Paws no Pátio: Fotos de Pets com o Papai Noel",
+      "meta": "Celebration Brewing Co. · 14h–17h · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/santa-paws-on-the-patio-holiday-pet-photos-at-celebration-brewing"
     }
   ],
   "blog": [
     {
-      "title": "Ofertas e brindes de aniversário em restaurantes perto de Celebration FL",
-      "tease": "Refeições, sobremesas e bebidas grátis no seu aniversário: a lista completa.",
-      "url": "https://www.livethecelebrationlife.com/blog/birthday-deals-and-freebies-at-restaurants-near-celebration-fl"
+      "title": "Onde adotar um pet perto de Celebration FL",
+      "tease": "O abrigo do condado em St. Cloud e ONGs locais prontas para te apresentar ao seu novo melhor amigo.",
+      "url": "https://www.livethecelebrationlife.com/blog/where-to-adopt-a-pet-near-celebration-fl"
     },
     {
-      "title": "As melhores lojas de artigos esportivos perto de Celebration FL",
-      "tease": "Onde os moradores compram roupas esportivas, equipamento de pesca e mais.",
-      "url": "https://www.livethecelebrationlife.com/blog/best-sporting-goods-stores-near-celebration-fl"
+      "title": "Como se tornar Cast Member da Disney perto de Celebration FL",
+      "tease": "Como se candidatar, quanto pagam as vagas e as vantagens de trabalhar aqui pertinho.",
+      "url": "https://www.livethecelebrationlife.com/blog/how-to-become-a-disney-cast-member-near-celebration-fl"
     },
     {
-      "title": "Quem faz o controle de mosquitos em Celebration FL e como pedir",
-      "tease": "Quem cuida do controle de mosquitos por aqui e como solicitar uma visita.",
-      "url": "https://www.livethecelebrationlife.com/blog/who-sprays-for-mosquitoes-in-celebration-fl-and-how-to-ask"
+      "title": "Ajuda gratuita com impostos perto de Celebration FL para a temporada 2027",
+      "tease": "Onde conseguir ajuda grátis para declarar seus impostos na próxima temporada.",
+      "url": "https://www.livethecelebrationlife.com/blog/free-tax-help-near-celebration-fl-for-the-2027-filing-season"
     }
   ],
   "storefront": {},
@@ -64,30 +64,30 @@
   "guide": {
     "label": "The Almanac",
     "title": "As festas de fim de ano em Celebration",
-    "body": "Now Snowing na Market Street, acendimentos de árvores, feirinhas de Natal e as luzes imperdíveis: seu dezembro inteiro, organizado.",
+    "body": "A neve na Market Street, acendimentos de árvores, feiras de Natal e as luzes imperdíveis: seu dezembro inteiro, resolvido.",
     "url": "https://www.livethecelebrationlife.com/guides/holidays",
-    "cta": "Baixe o guia grátis"
+    "cta": "Pegue o guia grátis"
   },
   "real_estate": {},
   "new_members": [],
   "deals": [
     {
-      "name": "Pure Barre Celebration",
-      "desc": "30% de desconto natalino no primeiro mês — até 31 de janeiro",
-      "tag": "30% OFF",
-      "url": "https://www.livethecelebrationlife.com/coupons/holiday-30-off-first-month-at-pure-barre-celebration"
+      "name": "Upper Crust Pizza Celebration",
+      "desc": "5 pizzas GG de queijo por $88 — até 27 de dez.",
+      "tag": "$88",
+      "url": "https://www.livethecelebrationlife.com/coupons/5-xl-cheese-pizzas-for-88-at-upper-crust-pizza-celebration"
     },
     {
-      "name": "Celebration Wellness Spa",
-      "desc": "Limpeza de pele personalizada por US$ 99 em dezembro — até 31 de dez",
-      "tag": "$99",
-      "url": "https://www.livethecelebrationlife.com/coupons/99-custom-facial-special-at-celebration-wellness-spa"
+      "name": "Thai Thani Celebration",
+      "desc": "Happy hour diário das 15h às 18h — até 11 de jan.",
+      "tag": "HAPPY HOUR",
+      "url": "https://www.livethecelebrationlife.com/coupons/daily-3-6-pm-happy-hour-at-thai-thani-celebration"
     },
     {
-      "name": "Cold Stone Creamery Sunset Walk",
-      "desc": "10% de desconto para moradores de Osceola — até 4 de janeiro",
-      "tag": "10% OFF",
-      "url": "https://www.livethecelebrationlife.com/coupons/10-off-for-osceola-locals-at-cold-stone-creamery-sunset-walk"
+      "name": "We Do Gymnastics Kissimmee",
+      "desc": "Aula experimental de ginástica grátis para crianças — até 13 de jan.",
+      "tag": "FREE",
+      "url": "https://www.livethecelebrationlife.com/coupons/free-trial-gymnastics-class-at-we-do-gymnastics-kissimmee"
     }
   ],
   "alist": [
@@ -103,7 +103,7 @@
     {
       "cat": "Quiropraxia · Kissimmee",
       "name": "Dishman Chiropractic and Wellness Center",
-      "desc": "Quiropraxia e bem-estar personalizados pertinho de casa.",
+      "desc": "Cuidados de quiropraxia e bem-estar personalizados, pertinho de casa.",
       "url": "https://www.livethecelebrationlife.com/united-states/kissimmee/top-category/dishman-chiropractic-and-wellness-center-inc",
       "cta": "Saiba mais",
       "emoji": "💆",
@@ -112,8 +112,8 @@
   ],
   "giveaway": {},
   "did_you_know": {
-    "headline": "O centro de Celebration foi planejado para ser percorrido a pé.",
-    "body": "Do lago até a Market Street, quase tudo fica a uma caminhada de distância, de propósito."
+    "headline": "Celebration foi idealizada pela Disney lá em 1996.",
+    "body": "E todo mês de dezembro a Market Street ainda \"neva\" de hora em hora, com flocos de espuma e tudo. Agora você já tem assunto para o próximo encontro. 😉"
   },
   "app_feature": {}
 }
