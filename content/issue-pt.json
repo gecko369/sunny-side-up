@@ -1,62 +1,62 @@
 {
-  "issue_date": "2026-12-17",
-  "issue_line": "Quinta-feira · 17 de dezembro de 2026",
-  "preheader": "O Concerto de Natal da CROA à beira do lago hoje à noite, o Messias de Handel na cidade, cafés da manhã com o Papai Noel, uma feira de Natal e fotos de pets com o Papai Noel — da Sunni. ☀️",
-  "forecast": "<strong>Bom dia, Celebration!</strong> Pegue algo quentinho e venha sentar um pouquinho na varanda, querida. Estamos naquele dezembro gostoso da Flórida, com dias de sol e noites mais fresquinhas, então deixe um casaquinho leve por perto para todas essas noites cheias de luzinhas.<br><br>E é uma das melhores semanas do ano para estar aqui em casa: o Concerto de Natal da CROA no Great Lawn hoje à noite, o <em>Messias</em> de Handel ali na Celebration Avenue e um sábado inteiro de diversão com o Papai Noel. Juntei tudo para você, além de três boas leituras e algumas ofertas docinhas. <strong>— Sunni</strong>",
+  "issue_date": "2026-12-24",
+  "issue_line": "Quinta-feira · 24 de dezembro de 2026",
+  "preheader": "Neve na Market Street na véspera de Natal, museu grátis, fotos com o Papai Noel, Kwanzaa em Winter Park e um fim de semana aconchegante — com carinho, Sunni. ☀️",
+  "forecast": "<strong>Feliz véspera de Natal, Celebration!</strong> Pegue seu chocolate quente e venha se sentar um pouquinho na varanda, querida. O fim de semana de Natal promete ser ameno e ensolarado, bem do jeitinho da Flórida, com tardes quentinhas e noites frescas, então deixe um casaquinho leve perto da porta para as noites cheias de luzinhas.<br><br>Seja com a casa cheia ou num Natal mais tranquilo, separei os jeitos mais gostosos de aproveitar o feriado pertinho de casa: neve na Market Street, as últimas noites do Papai Noel na cidade e alguns passeios fáceis para o fim de semana. E ainda três boas leituras e algumas ofertas bem úteis. Da minha varanda para a sua, boas festas! <strong>— Sunni</strong>",
   "top_billing": {
-    "title": "Concerto de Natal da CROA no Lakeside Park",
-    "when": "Quinta, 17 de dez. · Portões 18h · Show por volta das 19h30 · Lakeside Park · Grátis para moradores",
-    "body": "Se for fazer uma coisa só esta semana, meu bem, que seja esta. O concerto anual de Natal de Celebration volta hoje à noite ao Great Lawn do Lakeside Park, com música ao vivo à beira do lago e o bairro inteiro em cima das cangas. É grátis para moradores de Celebration, então leve sua identificação da CROA ou comprovante de residência. Os portões abrem às 18h e a música começa por volta das 19h30. Estacione nos estacionamentos do Town Center ou na garagem da Front Street e vá caminhando; depois, dê uma passadinha na Market Street para ver a neve.",
-    "url": "https://www.livethecelebrationlife.com/events/croa-holiday-concert-2026-lakeside-park-december-17",
-    "cta": "Ver os detalhes"
+    "title": "Está nevando na Market Street",
+    "when": "Todas as noites até quinta, 31 de dez. · Neve às 6, 7, 8 e 9 PM · Celebration Town Center · Grátis",
+    "body": "Não existe jeito melhor de passar a véspera de Natal por aqui, meu bem. Todas as noites até o Ano-Novo, cai neve sobre a Market Street às 6, 7, 8 e 9 PM, e as famílias enchem as calçadas com chocolate quente na mão. É uma tradição de Celebration há mais de 25 anos. A entrada e o estacionamento são grátis, dá para ir com carrinho de bebê e tem corais natalinos, passeios de carruagem e o trenzinho Celebration Express. Nos fins de semana os estacionamentos lotam por volta das 6:30, então chegue um pouquinho antes e entre a pé por uma rua lateral.",
+    "url": "https://www.livethecelebrationlife.com/events/now-snowing-nightly-holiday-snow-celebration-fl",
+    "cta": "Planeje sua noite de neve"
   },
   "events": [
     {
       "day": "Qui",
-      "name": "Orquestra Filarmônica de Orlando: O Messias de Handel",
-      "meta": "Community Presbyterian Church, Celebration · 19h · a partir de $35",
-      "url": "https://www.livethecelebrationlife.com/events/orlando-philharmonic-handels-messiah-in-celebration-dec-17"
+      "name": "Véspera de Natal grátis no Museu Morse",
+      "meta": "Winter Park · 9:30 AM–4 PM · música ao vivo 1–4 PM · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/free-christmas-eve-at-the-morse-museum-in-winter-park"
     },
     {
-      "day": "Sex",
-      "name": "Festa de Natal no Margaritaville com o Papai Noel",
-      "meta": "Margaritaville Resort Orlando · 18h–20h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/margaritaville-holiday-celebration-free-with-santa-dec-18"
-    },
-    {
-      "day": "Sáb",
-      "name": "Café da Manhã com o Papai Noel de Pijama",
-      "meta": "Chambers Park Community Center, Kissimmee · 10h–14h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/breakfast-with-santa-in-pajamas-free-kissimmee-dec-19"
+      "day": "Qui–Dom",
+      "name": "Fotos com o Papai Noel em Celebration",
+      "meta": "Celebration Town Center, Market Street · noites a partir das 5–5:30 PM · fechado no dia de Natal",
+      "url": "https://www.livethecelebrationlife.com/events/santa-photos-in-celebration-nov-27-to-dec-31"
     },
     {
       "day": "Sáb",
-      "name": "Feira de Natal na Celebration Brewing",
-      "meta": "Celebration Brewing Co. · 12h–17h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/christmas-market-at-celebration-brewing-local-vendors-dec-19"
+      "name": "Celebração de Kwanzaa da Flórida Central",
+      "meta": "Winter Park Community Center · 5–9 PM",
+      "url": "https://www.livethecelebrationlife.com/events/central-florida-kwanzaa-celebration-in-winter-park"
     },
     {
-      "day": "Sáb",
-      "name": "Santa Paws no Pátio: Fotos de Pets com o Papai Noel",
-      "meta": "Celebration Brewing Co. · 14h–17h · grátis",
-      "url": "https://www.livethecelebrationlife.com/events/santa-paws-on-the-patio-holiday-pet-photos-at-celebration-brewing"
+      "day": "Dom",
+      "name": "Yoga Pilates no Parque",
+      "meta": "Great Lawn no Lakeside Park, Celebration · 9 AM · primeira aula grátis",
+      "url": "https://www.livethecelebrationlife.com/events/yoga-pilates-in-the-park-sunday-classes-at-lakeside-park-celebration"
+    },
+    {
+      "day": "Dom",
+      "name": "Carros exóticos e café no Old Town",
+      "meta": "Trophy Row, Old Town Kissimmee · 10 AM–meio-dia · grátis",
+      "url": "https://www.livethecelebrationlife.com/events/old-town-exotic-cars-coffee-monthly-kissimmee-show"
     }
   ],
   "blog": [
     {
-      "title": "Onde adotar um pet perto de Celebration FL",
-      "tease": "O abrigo do condado em St. Cloud e ONGs locais prontas para te apresentar ao seu novo melhor amigo.",
-      "url": "https://www.livethecelebrationlife.com/blog/where-to-adopt-a-pet-near-celebration-fl"
+      "title": "Mensagens falsas de entrega e roubo de encomendas em Celebration FL",
+      "tease": "Como identificar aquelas mensagens golpe de \"encomenda retida\" e proteger suas entregas de verdade na varanda.",
+      "url": "https://www.livethecelebrationlife.com/blog/fake-delivery-texts-and-package-theft-in-celebration-fl"
     },
     {
-      "title": "Como se tornar Cast Member da Disney perto de Celebration FL",
-      "tease": "Como se candidatar, quanto pagam as vagas e as vantagens de trabalhar aqui pertinho.",
-      "url": "https://www.livethecelebrationlife.com/blog/how-to-become-a-disney-cast-member-near-celebration-fl"
+      "title": "Dá para plantar cítricos em Celebration FL?",
+      "tease": "Dá sim, com a variedade certa e um pouco de cuidado. Veja o que é preciso para colher suas próprias laranjas.",
+      "url": "https://www.livethecelebrationlife.com/blog/can-you-grow-citrus-trees-in-celebration-fl"
     },
     {
-      "title": "Ajuda gratuita com impostos perto de Celebration FL para a temporada 2027",
-      "tease": "Onde conseguir ajuda grátis para declarar seus impostos na próxima temporada.",
-      "url": "https://www.livethecelebrationlife.com/blog/free-tax-help-near-celebration-fl-for-the-2027-filing-season"
+      "title": "As melhores asinhas de frango perto de Celebration FL",
+      "tease": "Favoritos para dia de jogo e lugares locais, para você escolher bem na noite das asinhas.",
+      "url": "https://www.livethecelebrationlife.com/blog/the-best-chicken-wings-near-celebration-fl"
     }
   ],
   "storefront": {},
@@ -64,30 +64,30 @@
   "guide": {
     "label": "The Almanac",
     "title": "As festas de fim de ano em Celebration",
-    "body": "A neve na Market Street, acendimentos de árvores, feiras de Natal e as luzes imperdíveis: seu dezembro inteiro, resolvido.",
+    "body": "Neve na Market Street, acendimento de árvores, feirinhas de Natal e as luzes imperdíveis — seu dezembro inteiro, organizado.",
     "url": "https://www.livethecelebrationlife.com/guides/holidays",
-    "cta": "Pegue o guia grátis"
+    "cta": "Baixe o guia grátis"
   },
   "real_estate": {},
   "new_members": [],
   "deals": [
     {
-      "name": "Upper Crust Pizza Celebration",
-      "desc": "5 pizzas GG de queijo por $88 — até 27 de dez.",
-      "tag": "$88",
-      "url": "https://www.livethecelebrationlife.com/coupons/5-xl-cheese-pizzas-for-88-at-upper-crust-pizza-celebration"
-    },
-    {
-      "name": "Thai Thani Celebration",
-      "desc": "Happy hour diário das 15h às 18h — até 11 de jan.",
-      "tag": "HAPPY HOUR",
-      "url": "https://www.livethecelebrationlife.com/coupons/daily-3-6-pm-happy-hour-at-thai-thani-celebration"
-    },
-    {
-      "name": "We Do Gymnastics Kissimmee",
-      "desc": "Aula experimental de ginástica grátis para crianças — até 13 de jan.",
+      "name": "The Little Gym Celebration",
+      "desc": "Aula introdutória grátis para crianças de 4 meses a 12 anos",
       "tag": "FREE",
-      "url": "https://www.livethecelebrationlife.com/coupons/free-trial-gymnastics-class-at-we-do-gymnastics-kissimmee"
+      "url": "https://www.livethecelebrationlife.com/coupons/free-intro-class-at-the-little-gym-celebration"
+    },
+    {
+      "name": "Imperium Food & Wine Celebration",
+      "desc": "25% de desconto em qualquer garrafa de vinho toda quarta-feira — até 18 de jan.",
+      "tag": "25% OFF",
+      "url": "https://www.livethecelebrationlife.com/coupons/25-off-wine-bottles-wednesdays-at-imperium-celebration"
+    },
+    {
+      "name": "Crayola Experience Orlando",
+      "desc": "Pacote família com 4 ingressos, pizza, bebidas e salada por $142.95 — até 19 de jan.",
+      "tag": "$142.95",
+      "url": "https://www.livethecelebrationlife.com/coupons/142-95-family-4-pack-with-pizza-at-crayola-experience-orlando"
     }
   ],
   "alist": [
@@ -112,8 +112,8 @@
   ],
   "giveaway": {},
   "did_you_know": {
-    "headline": "Celebration foi idealizada pela Disney lá em 1996.",
-    "body": "E todo mês de dezembro a Market Street ainda \"neva\" de hora em hora, com flocos de espuma e tudo. Agora você já tem assunto para o próximo encontro. 😉"
+    "headline": "Celebration tem cerca de 233 dias de sol por ano.",
+    "body": "Isso é mais ou menos dois em cada três. De nada."
   },
   "app_feature": {}
 }

@@ -1,62 +1,62 @@
 {
-  "issue_date": "2026-12-17",
-  "issue_line": "Thursday · December 17, 2026",
-  "preheader": "The CROA Holiday Concert on the lakefront tonight, Handel's Messiah in town, Santa breakfasts, a Christmas market and pet photos with Santa — from Sunni. ☀️",
-  "forecast": "<strong>Well, good mornin', Celebration!</strong> Pour yourself something warm and come sit a spell on the porch, hunni. We've got that sweet Florida December going on, with sunny days and cooler evenings, so keep a light sweater handy for all the twinkly nights out this week.<br><br>And it's one of the best weeks of the year to be right here at home: the CROA Holiday Concert on the Great Lawn tonight, Handel's <em>Messiah</em> just down Celebration Avenue, and a whole Saturday of Santa fun. I rounded it all up, plus three good reads and a few sweet deals. <strong>— Sunni</strong>",
+  "issue_date": "2026-12-24",
+  "issue_line": "Thursday · December 24, 2026",
+  "preheader": "Christmas Eve snow on Market Street, a free museum day, Santa photos, Kwanzaa in Winter Park and a cozy weekend lineup — from Sunni. ☀️",
+  "forecast": "<strong>Merry Christmas Eve, Celebration!</strong> Grab your cocoa and come sit a spell on the porch, hunni. It's looking like a mild, sunny Florida Christmas weekend, the kind with warm afternoons and cool evenings, so keep a light sweater by the door for those twinkly nights out.<br><br>Whether you're hosting a houseful or keeping it quiet, I rounded up the sweetest ways to spend the holiday close to home: snow on Market Street, Santa's last nights in town, and a few easy weekend outings. Plus three good reads and some handy deals. From my porch to yours, merry everything! <strong>— Sunni</strong>",
   "top_billing": {
-    "title": "CROA Holiday Concert at Lakeside Park",
-    "when": "Thursday, Dec 17 · Gates 6:00 PM · Show about 7:30 PM · Lakeside Park · Free for residents",
-    "body": "If you do one thing this week, sugar, make it this one. Celebration's annual holiday concert returns to the Great Lawn at Lakeside Park tonight, with live music by the lake and the whole neighborhood out on blankets. It's free for Celebration residents, so bring your CROA ID or proof of residency. Gates open at 6 and the music starts around 7:30. Park at the Town Center lots or the Front Street garage and stroll over, then wander down to Market Street for the snow after.",
-    "url": "https://www.livethecelebrationlife.com/events/croa-holiday-concert-2026-lakeside-park-december-17",
-    "cta": "Get the details"
+    "title": "Now Snowing on Market Street",
+    "when": "Nightly through Thursday, Dec 31 · Snowfalls at 6, 7, 8 & 9 PM · Celebration Town Center · Free",
+    "body": "There's no better way to spend Christmas Eve in this town, sugar. Every night through New Year's Eve, snow falls across Market Street at 6, 7, 8 and 9 PM, and folks line the sidewalks with cocoa in hand. It's been a Celebration tradition for more than 25 years. Admission and parking are free, it's stroller-friendly, and there are carolers, carriage rides and the Celebration Express Train around the grounds. Weekend lots fill by about 6:30, so come a little early and stroll in from a side street.",
+    "url": "https://www.livethecelebrationlife.com/events/now-snowing-nightly-holiday-snow-celebration-fl",
+    "cta": "Plan your snowy night"
   },
   "events": [
     {
       "day": "Thu",
-      "name": "Orlando Philharmonic: Handel's Messiah",
-      "meta": "Community Presbyterian Church, Celebration · 7 PM · from $35",
-      "url": "https://www.livethecelebrationlife.com/events/orlando-philharmonic-handels-messiah-in-celebration-dec-17"
+      "name": "Free Christmas Eve at the Morse Museum",
+      "meta": "Winter Park · 9:30 AM–4 PM · live music 1–4 PM · free",
+      "url": "https://www.livethecelebrationlife.com/events/free-christmas-eve-at-the-morse-museum-in-winter-park"
     },
     {
-      "day": "Fri",
-      "name": "Margaritaville Holiday Celebration with Santa",
-      "meta": "Margaritaville Resort Orlando · 6–8 PM · free",
-      "url": "https://www.livethecelebrationlife.com/events/margaritaville-holiday-celebration-free-with-santa-dec-18"
-    },
-    {
-      "day": "Sat",
-      "name": "Breakfast with Santa in Pajamas",
-      "meta": "Chambers Park Community Center, Kissimmee · 10 AM–2 PM · free",
-      "url": "https://www.livethecelebrationlife.com/events/breakfast-with-santa-in-pajamas-free-kissimmee-dec-19"
+      "day": "Thu–Sun",
+      "name": "Santa Photos in Celebration",
+      "meta": "Celebration Town Center, Market Street · evenings from 5–5:30 PM · closed Christmas Day",
+      "url": "https://www.livethecelebrationlife.com/events/santa-photos-in-celebration-nov-27-to-dec-31"
     },
     {
       "day": "Sat",
-      "name": "Christmas Market at Celebration Brewing",
-      "meta": "Celebration Brewing Co. · 12–5 PM · free",
-      "url": "https://www.livethecelebrationlife.com/events/christmas-market-at-celebration-brewing-local-vendors-dec-19"
+      "name": "Central Florida Kwanzaa Celebration",
+      "meta": "Winter Park Community Center · 5–9 PM",
+      "url": "https://www.livethecelebrationlife.com/events/central-florida-kwanzaa-celebration-in-winter-park"
     },
     {
-      "day": "Sat",
-      "name": "Santa Paws on the Patio: Pet Photos with Santa",
-      "meta": "Celebration Brewing Co. · 2–5 PM · free",
-      "url": "https://www.livethecelebrationlife.com/events/santa-paws-on-the-patio-holiday-pet-photos-at-celebration-brewing"
+      "day": "Sun",
+      "name": "Yoga Pilates in the Park",
+      "meta": "Great Lawn at Lakeside Park, Celebration · 9 AM · first class free",
+      "url": "https://www.livethecelebrationlife.com/events/yoga-pilates-in-the-park-sunday-classes-at-lakeside-park-celebration"
+    },
+    {
+      "day": "Sun",
+      "name": "Exotic Cars & Coffee at Old Town",
+      "meta": "Trophy Row, Old Town Kissimmee · 10 AM–noon · free",
+      "url": "https://www.livethecelebrationlife.com/events/old-town-exotic-cars-coffee-monthly-kissimmee-show"
     }
   ],
   "blog": [
     {
-      "title": "Where to Adopt a Pet Near Celebration FL",
-      "tease": "The county shelter in St. Cloud plus local rescues ready to match you with a new best friend.",
-      "url": "https://www.livethecelebrationlife.com/blog/where-to-adopt-a-pet-near-celebration-fl"
+      "title": "Fake Delivery Texts and Package Theft in Celebration FL",
+      "tease": "How to spot those \"package on hold\" scam texts and keep real deliveries safe on your porch.",
+      "url": "https://www.livethecelebrationlife.com/blog/fake-delivery-texts-and-package-theft-in-celebration-fl"
     },
     {
-      "title": "How to Become a Disney Cast Member Near Celebration FL",
-      "tease": "How to apply, what the jobs pay, and the perks of working just up the road.",
-      "url": "https://www.livethecelebrationlife.com/blog/how-to-become-a-disney-cast-member-near-celebration-fl"
+      "title": "Can You Grow Citrus Trees in Celebration FL?",
+      "tease": "Yes, with the right variety and a little care. Here's what it takes to pick your own oranges.",
+      "url": "https://www.livethecelebrationlife.com/blog/can-you-grow-citrus-trees-in-celebration-fl"
     },
     {
-      "title": "Free Tax Help Near Celebration FL for the 2027 Filing Season",
-      "tease": "Where to get free help filing your taxes this coming season.",
-      "url": "https://www.livethecelebrationlife.com/blog/free-tax-help-near-celebration-fl-for-the-2027-filing-season"
+      "title": "The Best Chicken Wings Near Celebration FL",
+      "tease": "Game-day favorites and local counters, so you can pick the right spot for wing night.",
+      "url": "https://www.livethecelebrationlife.com/blog/the-best-chicken-wings-near-celebration-fl"
     }
   ],
   "storefront": {},
@@ -72,22 +72,22 @@
   "new_members": [],
   "deals": [
     {
-      "name": "Upper Crust Pizza Celebration",
-      "desc": "5 XL cheese pizzas for $88 — through Dec 27",
-      "tag": "$88",
-      "url": "https://www.livethecelebrationlife.com/coupons/5-xl-cheese-pizzas-for-88-at-upper-crust-pizza-celebration"
-    },
-    {
-      "name": "Thai Thani Celebration",
-      "desc": "Daily 3–6 PM happy hour — through Jan 11",
-      "tag": "HAPPY HOUR",
-      "url": "https://www.livethecelebrationlife.com/coupons/daily-3-6-pm-happy-hour-at-thai-thani-celebration"
-    },
-    {
-      "name": "We Do Gymnastics Kissimmee",
-      "desc": "Free trial gymnastics class for kids — through Jan 13",
+      "name": "The Little Gym Celebration",
+      "desc": "Free intro class for kids 4 months to 12 years",
       "tag": "FREE",
-      "url": "https://www.livethecelebrationlife.com/coupons/free-trial-gymnastics-class-at-we-do-gymnastics-kissimmee"
+      "url": "https://www.livethecelebrationlife.com/coupons/free-intro-class-at-the-little-gym-celebration"
+    },
+    {
+      "name": "Imperium Food & Wine Celebration",
+      "desc": "25% off any bottle of wine every Wednesday — through Jan 18",
+      "tag": "25% OFF",
+      "url": "https://www.livethecelebrationlife.com/coupons/25-off-wine-bottles-wednesdays-at-imperium-celebration"
+    },
+    {
+      "name": "Crayola Experience Orlando",
+      "desc": "Family 4-pack with pizza, drinks and salad for $142.95 — through Jan 19",
+      "tag": "$142.95",
+      "url": "https://www.livethecelebrationlife.com/coupons/142-95-family-4-pack-with-pizza-at-crayola-experience-orlando"
     }
   ],
   "alist": [
@@ -112,8 +112,8 @@
   ],
   "giveaway": {},
   "did_you_know": {
-    "headline": "Celebration was dreamed up by Disney back in 1996.",
-    "body": "And every December, Market Street still \"snows\" on the hour — soap-foam flurries and all. Now you've got something to say at the cookout. 😉"
+    "headline": "Celebration sees about 233 sunny days a year.",
+    "body": "That's roughly two out of every three. You're welcome."
   },
   "app_feature": {}
 }
